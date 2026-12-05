@@ -1,0 +1,268 @@
+{
+  "generated_at": "2026-12-06 00:57:50",
+  "num_runs": 2,
+  "scenarios": {
+    "standard": {
+      "benefit": {
+        "reps": 1,
+        "all_verified": true,
+        "wa_data": {
+          "values": [
+            1.4734
+          ],
+          "mean": 1.4734,
+          "std": 0.0
+        },
+        "wa_records": {
+          "values": [
+            1.4563
+          ],
+          "mean": 1.4563,
+          "std": 0.0
+        },
+        "wa_total_incl_meta": {
+          "values": [
+            1.4943
+          ],
+          "mean": 1.4943,
+          "std": 0.0
+        },
+        "overwrite_s": {
+          "values": [
+            13.224
+          ],
+          "mean": 13.224,
+          "std": 0.0
+        },
+        "ops_per_s": {
+          "values": [
+            1814.9
+          ],
+          "mean": 1814.9,
+          "std": 0.0
+        },
+        "drain_s": {
+          "values": [
+            1.043
+          ],
+          "mean": 1.043,
+          "std": 0.0
+        },
+        "drain_rounds": {
+          "values": [
+            38
+          ],
+          "mean": 38.0,
+          "std": 0.0
+        },
+        "stall_events": {
+          "values": [
+            0
+          ],
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "stall_ms": {
+          "values": [
+            0.0
+          ],
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "stall_p99_ms": {
+          "values": [
+            0.0
+          ],
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "stall_max_ms": {
+          "values": [
+            0.0
+          ],
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "write_p50_ms": {
+          "values": [
+            0.8851
+          ],
+          "mean": 0.8851,
+          "std": 0.0
+        },
+        "write_p95_ms": {
+          "values": [
+            14.5673
+          ],
+          "mean": 14.5673,
+          "std": 0.0
+        },
+        "write_p99_ms": {
+          "values": [
+            20.7614
+          ],
+          "mean": 20.7614,
+          "std": 0.0
+        },
+        "gc_rounds": {
+          "values": [
+            546
+          ],
+          "mean": 546.0,
+          "std": 0.0
+        },
+        "gc_moved": {
+          "values": [
+            10952
+          ],
+          "mean": 10952.0,
+          "std": 0.0
+        },
+        "gc_race_skips": {
+          "values": [
+            148
+          ],
+          "mean": 148.0,
+          "std": 0.0
+        },
+        "gc_victim_util_mean": {
+          "values": [
+            0.3177
+          ],
+          "mean": 0.3177,
+          "std": 0.0
+        }
+      },
+      "lowutil": {
+        "reps": 1,
+        "all_verified": true,
+        "wa_data": {
+          "values": [
+            1.4711
+          ],
+          "mean": 1.4711,
+          "std": 0.0
+        },
+        "wa_records": {
+          "values": [
+            1.454
+          ],
+          "mean": 1.454,
+          "std": 0.0
+        },
+        "wa_total_incl_meta": {
+          "values": [
+            1.4919
+          ],
+          "mean": 1.4919,
+          "std": 0.0
+        },
+        "overwrite_s": {
+          "values": [
+            13.254
+          ],
+          "mean": 13.254,
+          "std": 0.0
+        },
+        "ops_per_s": {
+          "values": [
+            1810.7
+          ],
+          "mean": 1810.7,
+          "std": 0.0
+        },
+        "drain_s": {
+          "values": [
+            0.983
+          ],
+          "mean": 0.983,
+          "std": 0.0
+        },
+        "drain_rounds": {
+          "values": [
+            36
+          ],
+          "mean": 36.0,
+          "std": 0.0
+        },
+        "stall_events": {
+          "values": [
+            0
+          ],
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "stall_ms": {
+          "values": [
+            0.0
+          ],
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "stall_p99_ms": {
+          "values": [
+            0.0
+          ],
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "stall_max_ms": {
+          "values": [
+            0.0
+          ],
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "write_p50_ms": {
+          "values": [
+            0.8886
+          ],
+          "mean": 0.8886,
+          "std": 0.0
+        },
+        "write_p95_ms": {
+          "values": [
+            14.5822
+          ],
+          "mean": 14.5822,
+          "std": 0.0
+        },
+        "write_p99_ms": {
+          "values": [
+            20.4542
+          ],
+          "mean": 20.4542,
+          "std": 0.0
+        },
+        "gc_rounds": {
+          "values": [
+            545
+          ],
+          "mean": 545.0,
+          "std": 0.0
+        },
+        "gc_moved": {
+          "values": [
+            10897
+          ],
+          "mean": 10897.0,
+          "std": 0.0
+        },
+        "gc_race_skips": {
+          "values": [
+            127
+          ],
+          "mean": 127.0,
+          "std": 0.0
+        },
+        "gc_victim_util_mean": {
+          "values": [
+            0.3161
+          ],
+          "mean": 0.3161,
+          "std": 0.0
+        }
+      }
+    }
+  }
+}

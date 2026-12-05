@@ -1,0 +1,5 @@
+{"t": 0.147, "free_total": 8, "free_general": 6, "reserve": 2, "used_segments": 6, "active_idx": 6, "gc_idx": null, "gc_rounds": 0, "gc_moved": 0, "stall_events": 0, "stall_ms_cum": 0.0}
+{"t": 0.397, "free_total": 2, "free_general": 1, "reserve": 1, "used_segments": 11, "active_idx": 8, "gc_idx": 11, "gc_rounds": 13, "gc_moved": 95, "stall_events": 0, "stall_ms_cum": 0.0}
+{"t": 0.647, "free_total": 2, "free_general": 1, "reserve": 1, "used_segments": 12, "active_idx": 9, "gc_idx": 7, "gc_rounds": 31, "gc_moved": 208, "stall_events": 0, "stall_ms_cum": 0.0}
+{"t": 0.898, "free_total": 4, "free_general": 3, "reserve": 1, "used_segments": 10, "active_idx": 3, "gc_idx": 6, "gc_rounds": 49, "gc_moved": 318, "stall_events": 0, "stall_ms_cum": 0.0}
+{"t": 1.148, "free_total": 6, "free_general": 5, "reserve": 1, "used_segments": 7, "active_idx": 7, "gc_idx": 4, "gc_rounds": 65, "gc_moved": 447, "stall_events": 0, "stall_ms_cum": 0.0}

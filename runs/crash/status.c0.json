@@ -1,0 +1,1 @@
+{"pid": 2014, "ops_done": 17001, "elapsed_s": 25.744, "gc_rounds": 989, "gc_moved": 14870, "gc_race_skips": 267, "stall_events": 150, "stall_ms": 3256.62, "gc_errors": [], "free_total": 1, "registry": 25}

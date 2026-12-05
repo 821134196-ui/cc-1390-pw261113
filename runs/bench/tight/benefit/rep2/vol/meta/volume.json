@@ -1,0 +1,14 @@
+{
+  "bid_lock_stripes": 256,
+  "block_size": 4096,
+  "fsync_commit": false,
+  "gc_drain_round_limit": 50000,
+  "gc_kick_watermark": 10,
+  "gc_policy": "benefit",
+  "max_victim_util": 0.9,
+  "num_segments": 30,
+  "recover_on_open": true,
+  "reserve_free": 2,
+  "seg_records": 64,
+  "wal_checkpoint_bytes": 131072
+}

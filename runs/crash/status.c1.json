@@ -1,0 +1,1 @@
+{"pid": 2020, "ops_done": 21001, "elapsed_s": 25.868, "gc_rounds": 1234, "gc_moved": 18657, "gc_race_skips": 329, "stall_events": 169, "stall_ms": 1037.23, "gc_errors": [], "free_total": 1, "registry": 24}

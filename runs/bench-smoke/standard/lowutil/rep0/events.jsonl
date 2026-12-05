@@ -1,0 +1,199 @@
+{"event": "gc_begin", "ts_ns": 1515917510241068, "gc_id": 3, "seg": 6, "policy": "lowutil", "live": 13, "cap": 16, "util": 0.8125, "free_before": 6, "wall_s": 0.174}
+{"event": "gc_done", "ts_ns": 1515917542430949, "gc_id": 3, "seg": 6, "policy": "lowutil", "live": 13, "cap": 16, "util": 0.8125, "moved": 10, "race_skips": 3, "bad": 0, "duration_ns": 32179156, "bytes_moved": 41440, "free_after_pending": 4, "wall_s": 0.2059}
+{"event": "gc_freed", "gc_id": 3, "seg": 6, "free_after": 5, "wall_s": 0.2077}
+{"event": "gc_begin", "ts_ns": 1515917544609322, "gc_id": 4, "seg": 8, "policy": "lowutil", "live": 10, "cap": 16, "util": 0.625, "free_before": 5, "wall_s": 0.2083}
+{"event": "gc_done", "ts_ns": 1515917572664786, "gc_id": 4, "seg": 8, "policy": "lowutil", "live": 10, "cap": 16, "util": 0.625, "moved": 9, "race_skips": 1, "bad": 0, "duration_ns": 28047855, "bytes_moved": 37296, "free_after_pending": 3, "wall_s": 0.2362}
+{"event": "gc_freed", "gc_id": 4, "seg": 8, "free_after": 4, "wall_s": 0.2377}
+{"event": "gc_begin", "ts_ns": 1515917574466513, "gc_id": 5, "seg": 9, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 0.2382}
+{"event": "gc_done", "ts_ns": 1515917581541804, "gc_id": 5, "seg": 9, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 7, "race_skips": 1, "bad": 0, "duration_ns": 7068541, "bytes_moved": 29008, "free_after_pending": 4, "wall_s": 0.2451}
+{"event": "gc_freed", "gc_id": 5, "seg": 9, "free_after": 4, "wall_s": 0.2474}
+{"event": "gc_begin", "ts_ns": 1515917584278094, "gc_id": 6, "seg": 10, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.248}
+{"event": "gc_done", "ts_ns": 1515917615076696, "gc_id": 6, "seg": 10, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 30789912, "bytes_moved": 29008, "free_after_pending": 2, "wall_s": 0.2786}
+{"event": "gc_freed", "gc_id": 6, "seg": 10, "free_after": 3, "wall_s": 0.2802}
+{"event": "gc_begin", "ts_ns": 1515917617011135, "gc_id": 7, "seg": 5, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 3, "wall_s": 0.2808}
+{"event": "gc_done", "ts_ns": 1515917624247014, "gc_id": 7, "seg": 5, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 7227089, "bytes_moved": 33152, "free_after_pending": 3, "wall_s": 0.2878}
+{"event": "gc_freed", "gc_id": 7, "seg": 5, "free_after": 4, "wall_s": 0.2897}
+{"event": "gc_begin", "ts_ns": 1515917626438752, "gc_id": 8, "seg": 7, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 0.2902}
+{"event": "gc_done", "ts_ns": 1515917653818193, "gc_id": 8, "seg": 7, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 27369531, "bytes_moved": 33152, "free_after_pending": 2, "wall_s": 0.3173}
+{"event": "gc_freed", "gc_id": 8, "seg": 7, "free_after": 3, "wall_s": 0.3193}
+{"event": "gc_begin", "ts_ns": 1515917656174277, "gc_id": 9, "seg": 4, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 3, "wall_s": 0.3199}
+{"event": "gc_done", "ts_ns": 1515917664437486, "gc_id": 9, "seg": 4, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 8255584, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 0.3279}
+{"event": "gc_freed", "gc_id": 9, "seg": 4, "free_after": 4, "wall_s": 0.3299}
+{"event": "gc_begin", "ts_ns": 1515917666829281, "gc_id": 10, "seg": 11, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.3308}
+{"event": "gc_done", "ts_ns": 1515917672455688, "gc_id": 10, "seg": 11, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 5618499, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.336}
+{"event": "gc_freed", "gc_id": 10, "seg": 11, "free_after": 4, "wall_s": 0.3374}
+{"event": "gc_begin", "ts_ns": 1515917674164099, "gc_id": 11, "seg": 12, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 0.338}
+{"event": "gc_done", "ts_ns": 1515917696709092, "gc_id": 11, "seg": 12, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 22541045, "bytes_moved": 24864, "free_after_pending": 2, "wall_s": 0.3602}
+{"event": "gc_freed", "gc_id": 11, "seg": 12, "free_after": 3, "wall_s": 0.3615}
+{"event": "gc_begin", "ts_ns": 1515917698174374, "gc_id": 12, "seg": 2, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 3, "wall_s": 0.3618}
+{"event": "gc_done", "ts_ns": 1515917702718576, "gc_id": 12, "seg": 2, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 4541050, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.3662}
+{"event": "gc_freed", "gc_id": 12, "seg": 2, "free_after": 4, "wall_s": 0.3678}
+{"event": "gc_begin", "ts_ns": 1515917704498690, "gc_id": 13, "seg": 3, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.3682}
+{"event": "gc_done", "ts_ns": 1515917727703219, "gc_id": 13, "seg": 3, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 6, "race_skips": 1, "bad": 0, "duration_ns": 23200797, "bytes_moved": 24864, "free_after_pending": 2, "wall_s": 0.3914}
+{"event": "gc_freed", "gc_id": 13, "seg": 3, "free_after": 3, "wall_s": 0.3932}
+{"event": "gc_begin", "ts_ns": 1515917729988172, "gc_id": 14, "seg": 6, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 3, "wall_s": 0.3937}
+{"event": "gc_done", "ts_ns": 1515917734701486, "gc_id": 14, "seg": 6, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 4708701, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 0.3982}
+{"event": "gc_freed", "gc_id": 14, "seg": 6, "free_after": 4, "wall_s": 0.4001}
+{"event": "gc_begin", "ts_ns": 1515917736781121, "gc_id": 15, "seg": 8, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 0.4004}
+{"event": "gc_done", "ts_ns": 1515917740811521, "gc_id": 15, "seg": 8, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 4026768, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 0.4043}
+{"event": "gc_freed", "gc_id": 15, "seg": 8, "free_after": 4, "wall_s": 0.4061}
+{"event": "gc_begin", "ts_ns": 1515917743102511, "gc_id": 16, "seg": 1, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 0.4069}
+{"event": "gc_done", "ts_ns": 1515917768473020, "gc_id": 16, "seg": 1, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 7, "race_skips": 1, "bad": 0, "duration_ns": 25365221, "bytes_moved": 29008, "free_after_pending": 2, "wall_s": 0.432}
+{"event": "gc_freed", "gc_id": 16, "seg": 1, "free_after": 3, "wall_s": 0.4332}
+{"event": "gc_begin", "ts_ns": 1515917769918701, "gc_id": 17, "seg": 5, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 3, "wall_s": 0.4336}
+{"event": "gc_done", "ts_ns": 1515917774152259, "gc_id": 17, "seg": 5, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 4229883, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 0.4377}
+{"event": "gc_freed", "gc_id": 17, "seg": 5, "free_after": 4, "wall_s": 0.4389}
+{"event": "gc_begin", "ts_ns": 1515917775613084, "gc_id": 18, "seg": 9, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.4393}
+{"event": "gc_done", "ts_ns": 1515917799206103, "gc_id": 18, "seg": 9, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 23589136, "bytes_moved": 29008, "free_after_pending": 2, "wall_s": 0.4627}
+{"event": "gc_freed", "gc_id": 18, "seg": 9, "free_after": 3, "wall_s": 0.4641}
+{"event": "gc_begin", "ts_ns": 1515917800759436, "gc_id": 19, "seg": 7, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 3, "wall_s": 0.4644}
+{"event": "gc_done", "ts_ns": 1515917817044032, "gc_id": 19, "seg": 7, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 16279437, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.4806}
+{"event": "gc_freed", "gc_id": 19, "seg": 7, "free_after": 4, "wall_s": 0.4822}
+{"event": "gc_begin", "ts_ns": 1515917818876758, "gc_id": 20, "seg": 11, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "free_before": 4, "wall_s": 0.4826}
+{"event": "gc_done", "ts_ns": 1515917822801272, "gc_id": 20, "seg": 11, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "moved": 5, "race_skips": 0, "bad": 0, "duration_ns": 3920591, "bytes_moved": 20720, "free_after_pending": 3, "wall_s": 0.4863}
+{"event": "gc_freed", "gc_id": 20, "seg": 11, "free_after": 4, "wall_s": 0.4879}
+{"event": "gc_begin", "ts_ns": 1515917824621783, "gc_id": 21, "seg": 4, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.4883}
+{"event": "gc_done", "ts_ns": 1515917848032605, "gc_id": 21, "seg": 4, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 23407069, "bytes_moved": 29008, "free_after_pending": 2, "wall_s": 0.5115}
+{"event": "gc_freed", "gc_id": 21, "seg": 4, "free_after": 3, "wall_s": 0.5129}
+{"event": "gc_begin", "ts_ns": 1515917849559084, "gc_id": 22, "seg": 10, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "free_before": 3, "wall_s": 0.5132}
+{"event": "gc_done", "ts_ns": 1515917853251987, "gc_id": 22, "seg": 10, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "moved": 5, "race_skips": 0, "bad": 0, "duration_ns": 3689176, "bytes_moved": 20720, "free_after_pending": 3, "wall_s": 0.5168}
+{"event": "gc_freed", "gc_id": 22, "seg": 10, "free_after": 4, "wall_s": 0.5187}
+{"event": "gc_begin", "ts_ns": 1515917855423092, "gc_id": 23, "seg": 12, "policy": "lowutil", "live": 9, "cap": 16, "util": 0.5625, "free_before": 4, "wall_s": 0.5191}
+{"event": "gc_done", "ts_ns": 1515917881458808, "gc_id": 23, "seg": 12, "policy": "lowutil", "live": 9, "cap": 16, "util": 0.5625, "moved": 9, "race_skips": 0, "bad": 0, "duration_ns": 26030577, "bytes_moved": 37296, "free_after_pending": 2, "wall_s": 0.545}
+{"event": "gc_freed", "gc_id": 23, "seg": 12, "free_after": 3, "wall_s": 0.5467}
+{"event": "gc_begin", "ts_ns": 1515917883412772, "gc_id": 24, "seg": 2, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 3, "wall_s": 0.5471}
+{"event": "gc_done", "ts_ns": 1515917887755286, "gc_id": 24, "seg": 2, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 4338934, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.5513}
+{"event": "gc_freed", "gc_id": 24, "seg": 2, "free_after": 4, "wall_s": 0.5536}
+{"event": "gc_begin", "ts_ns": 1515917890324604, "gc_id": 25, "seg": 3, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 0.554}
+{"event": "gc_done", "ts_ns": 1515917894007483, "gc_id": 25, "seg": 3, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 3679767, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 0.5575}
+{"event": "gc_freed", "gc_id": 25, "seg": 3, "free_after": 4, "wall_s": 0.5591}
+{"event": "gc_begin", "ts_ns": 1515917896039081, "gc_id": 26, "seg": 1, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 0.5598}
+{"event": "gc_done", "ts_ns": 1515917919027186, "gc_id": 26, "seg": 1, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 5, "race_skips": 3, "bad": 0, "duration_ns": 22984742, "bytes_moved": 20720, "free_after_pending": 2, "wall_s": 0.5825}
+{"event": "gc_freed", "gc_id": 26, "seg": 1, "free_after": 3, "wall_s": 0.5838}
+{"event": "gc_begin", "ts_ns": 1515917920447671, "gc_id": 27, "seg": 5, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "free_before": 3, "wall_s": 0.5841}
+{"event": "gc_done", "ts_ns": 1515917924332132, "gc_id": 27, "seg": 5, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "moved": 5, "race_skips": 0, "bad": 0, "duration_ns": 3880459, "bytes_moved": 20720, "free_after_pending": 3, "wall_s": 0.5878}
+{"event": "gc_freed", "gc_id": 27, "seg": 5, "free_after": 4, "wall_s": 0.5894}
+{"event": "gc_begin", "ts_ns": 1515917926154549, "gc_id": 28, "seg": 6, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 0.5899}
+{"event": "gc_done", "ts_ns": 1515917948780874, "gc_id": 28, "seg": 6, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 22622237, "bytes_moved": 33152, "free_after_pending": 2, "wall_s": 0.6123}
+{"event": "gc_freed", "gc_id": 28, "seg": 6, "free_after": 3, "wall_s": 0.614}
+{"event": "gc_begin", "ts_ns": 1515917950674420, "gc_id": 29, "seg": 4, "policy": "lowutil", "live": 4, "cap": 16, "util": 0.25, "free_before": 3, "wall_s": 0.6144}
+{"event": "gc_done", "ts_ns": 1515917953758873, "gc_id": 29, "seg": 4, "policy": "lowutil", "live": 4, "cap": 16, "util": 0.25, "moved": 4, "race_skips": 0, "bad": 0, "duration_ns": 3080577, "bytes_moved": 16576, "free_after_pending": 3, "wall_s": 0.6173}
+{"event": "gc_freed", "gc_id": 29, "seg": 4, "free_after": 4, "wall_s": 0.6187}
+{"event": "gc_begin", "ts_ns": 1515917955336118, "gc_id": 30, "seg": 8, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.6192}
+{"event": "gc_done", "ts_ns": 1515917960553110, "gc_id": 30, "seg": 8, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 6, "race_skips": 1, "bad": 0, "duration_ns": 5213778, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 0.6241}
+{"event": "gc_freed", "gc_id": 30, "seg": 8, "free_after": 4, "wall_s": 0.6254}
+{"event": "gc_begin", "ts_ns": 1515917962080104, "gc_id": 31, "seg": 7, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 0.6257}
+{"event": "gc_done", "ts_ns": 1515917985883799, "gc_id": 31, "seg": 7, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 23798686, "bytes_moved": 24864, "free_after_pending": 2, "wall_s": 0.6494}
+{"event": "gc_freed", "gc_id": 31, "seg": 7, "free_after": 3, "wall_s": 0.651}
+{"event": "gc_begin", "ts_ns": 1515917987718921, "gc_id": 32, "seg": 2, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 3, "wall_s": 0.6514}
+{"event": "gc_done", "ts_ns": 1515917992838051, "gc_id": 32, "seg": 2, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 5114760, "bytes_moved": 33152, "free_after_pending": 3, "wall_s": 0.6563}
+{"event": "gc_freed", "gc_id": 32, "seg": 2, "free_after": 4, "wall_s": 0.6577}
+{"event": "gc_begin", "ts_ns": 1515917994373168, "gc_id": 33, "seg": 3, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 0.6582}
+{"event": "gc_done", "ts_ns": 1515918019469061, "gc_id": 33, "seg": 3, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 25092130, "bytes_moved": 33152, "free_after_pending": 2, "wall_s": 0.683}
+{"event": "gc_freed", "gc_id": 33, "seg": 3, "free_after": 3, "wall_s": 0.6845}
+{"event": "gc_begin", "ts_ns": 1515918021202181, "gc_id": 34, "seg": 10, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "free_before": 3, "wall_s": 0.6849}
+{"event": "gc_done", "ts_ns": 1515918024173342, "gc_id": 34, "seg": 10, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "moved": 5, "race_skips": 0, "bad": 0, "duration_ns": 2967331, "bytes_moved": 20720, "free_after_pending": 3, "wall_s": 0.6877}
+{"event": "gc_freed", "gc_id": 34, "seg": 10, "free_after": 4, "wall_s": 0.6893}
+{"event": "gc_begin", "ts_ns": 1515918026005709, "gc_id": 35, "seg": 9, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.6897}
+{"event": "gc_done", "ts_ns": 1515918031665858, "gc_id": 35, "seg": 9, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 5656051, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.6952}
+{"event": "gc_freed", "gc_id": 35, "seg": 9, "free_after": 4, "wall_s": 0.6965}
+{"event": "gc_begin", "ts_ns": 1515918033151947, "gc_id": 36, "seg": 11, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 0.697}
+{"event": "gc_done", "ts_ns": 1515918056268109, "gc_id": 36, "seg": 11, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 5, "race_skips": 1, "bad": 0, "duration_ns": 23111239, "bytes_moved": 20720, "free_after_pending": 2, "wall_s": 0.7198}
+{"event": "gc_freed", "gc_id": 36, "seg": 11, "free_after": 3, "wall_s": 0.7212}
+{"event": "gc_begin", "ts_ns": 1515918057990222, "gc_id": 37, "seg": 1, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 3, "wall_s": 0.7217}
+{"event": "gc_done", "ts_ns": 1515918062618632, "gc_id": 37, "seg": 1, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 4623996, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.7261}
+{"event": "gc_freed", "gc_id": 37, "seg": 1, "free_after": 4, "wall_s": 0.7277}
+{"event": "gc_begin", "ts_ns": 1515918064385193, "gc_id": 38, "seg": 5, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 0.7281}
+{"event": "gc_done", "ts_ns": 1515918087250436, "gc_id": 38, "seg": 5, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 22861321, "bytes_moved": 33152, "free_after_pending": 2, "wall_s": 0.7508}
+{"event": "gc_freed", "gc_id": 38, "seg": 5, "free_after": 3, "wall_s": 0.7521}
+{"event": "gc_begin", "ts_ns": 1515918088770913, "gc_id": 39, "seg": 12, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 3, "wall_s": 0.7527}
+{"event": "gc_done", "ts_ns": 1515918092711856, "gc_id": 39, "seg": 12, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 3936486, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 0.7562}
+{"event": "gc_freed", "gc_id": 39, "seg": 12, "free_after": 4, "wall_s": 0.7578}
+{"event": "gc_begin", "ts_ns": 1515918094473098, "gc_id": 40, "seg": 4, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 0.7582}
+{"event": "gc_done", "ts_ns": 1515918099642311, "gc_id": 40, "seg": 4, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 5165686, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 0.7631}
+{"event": "gc_freed", "gc_id": 40, "seg": 4, "free_after": 4, "wall_s": 0.765}
+{"event": "gc_begin", "ts_ns": 1515918101795892, "gc_id": 41, "seg": 8, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.7656}
+{"event": "gc_done", "ts_ns": 1515918128071347, "gc_id": 41, "seg": 8, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 26271859, "bytes_moved": 29008, "free_after_pending": 2, "wall_s": 0.7916}
+{"event": "gc_freed", "gc_id": 41, "seg": 8, "free_after": 3, "wall_s": 0.7928}
+{"event": "gc_begin", "ts_ns": 1515918129518312, "gc_id": 42, "seg": 7, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "free_before": 3, "wall_s": 0.7932}
+{"event": "gc_done", "ts_ns": 1515918133201898, "gc_id": 42, "seg": 7, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "moved": 5, "race_skips": 0, "bad": 0, "duration_ns": 3679210, "bytes_moved": 20720, "free_after_pending": 3, "wall_s": 0.7967}
+{"event": "gc_freed", "gc_id": 42, "seg": 7, "free_after": 4, "wall_s": 0.798}
+{"event": "gc_begin", "ts_ns": 1515918134894225, "gc_id": 43, "seg": 3, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.7986}
+{"event": "gc_done", "ts_ns": 1515918139527830, "gc_id": 43, "seg": 3, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 4628971, "bytes_moved": 29008, "free_after_pending": 4, "wall_s": 0.803}
+{"event": "gc_freed", "gc_id": 43, "seg": 3, "free_after": 5, "wall_s": 0.8048}
+{"event": "gc_begin", "ts_ns": 1515918141463142, "gc_id": 44, "seg": 6, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 5, "wall_s": 0.8055}
+{"event": "gc_done", "ts_ns": 1515918165545561, "gc_id": 44, "seg": 6, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 24078259, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.8291}
+{"event": "gc_freed", "gc_id": 44, "seg": 6, "free_after": 4, "wall_s": 0.8306}
+{"event": "gc_begin", "ts_ns": 1515918167366361, "gc_id": 45, "seg": 10, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 0.831}
+{"event": "gc_done", "ts_ns": 1515918180184031, "gc_id": 45, "seg": 10, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 12813243, "bytes_moved": 24864, "free_after_pending": 4, "wall_s": 0.8437}
+{"event": "gc_freed", "gc_id": 45, "seg": 10, "free_after": 4, "wall_s": 0.8454}
+{"event": "gc_begin", "ts_ns": 1515918182015031, "gc_id": 46, "seg": 1, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 0.8457}
+{"event": "gc_done", "ts_ns": 1515918210179735, "gc_id": 46, "seg": 1, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 5, "race_skips": 1, "bad": 0, "duration_ns": 28161012, "bytes_moved": 20720, "free_after_pending": 2, "wall_s": 0.8737}
+{"event": "gc_freed", "gc_id": 46, "seg": 1, "free_after": 3, "wall_s": 0.8784}
+{"event": "gc_begin", "ts_ns": 1515918215201252, "gc_id": 47, "seg": 2, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 3, "wall_s": 0.8806}
+{"event": "gc_done", "ts_ns": 1515918221966690, "gc_id": 47, "seg": 2, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 6760639, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.8855}
+{"event": "gc_freed", "gc_id": 47, "seg": 2, "free_after": 4, "wall_s": 0.8872}
+{"event": "gc_begin", "ts_ns": 1515918223981846, "gc_id": 48, "seg": 9, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.8877}
+{"event": "gc_done", "ts_ns": 1515918230079066, "gc_id": 48, "seg": 9, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 6094123, "bytes_moved": 29008, "free_after_pending": 4, "wall_s": 0.8936}
+{"event": "gc_freed", "gc_id": 48, "seg": 9, "free_after": 5, "wall_s": 0.8952}
+{"event": "gc_begin", "ts_ns": 1515918231891634, "gc_id": 49, "seg": 11, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "free_before": 4, "wall_s": 0.8956}
+{"event": "gc_done", "ts_ns": 1515918260046370, "gc_id": 49, "seg": 11, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "moved": 4, "race_skips": 1, "bad": 0, "duration_ns": 28150414, "bytes_moved": 16576, "free_after_pending": 2, "wall_s": 0.9236}
+{"event": "gc_freed", "gc_id": 49, "seg": 11, "free_after": 3, "wall_s": 0.9247}
+{"event": "gc_begin", "ts_ns": 1515918261383820, "gc_id": 50, "seg": 3, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "free_before": 3, "wall_s": 0.9251}
+{"event": "gc_done", "ts_ns": 1515918265470225, "gc_id": 50, "seg": 3, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "moved": 5, "race_skips": 0, "bad": 0, "duration_ns": 4082161, "bytes_moved": 20720, "free_after_pending": 3, "wall_s": 0.929}
+{"event": "gc_freed", "gc_id": 50, "seg": 3, "free_after": 4, "wall_s": 0.9306}
+{"event": "gc_begin", "ts_ns": 1515918267314989, "gc_id": 51, "seg": 5, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.9311}
+{"event": "gc_done", "ts_ns": 1515918273453246, "gc_id": 51, "seg": 5, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 6135094, "bytes_moved": 29008, "free_after_pending": 4, "wall_s": 0.937}
+{"event": "gc_freed", "gc_id": 51, "seg": 5, "free_after": 5, "wall_s": 0.9384}
+{"event": "gc_begin", "ts_ns": 1515918275105347, "gc_id": 52, "seg": 8, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 5, "wall_s": 0.939}
+{"event": "gc_done", "ts_ns": 1515918297482185, "gc_id": 52, "seg": 8, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 22372637, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 0.961}
+{"event": "gc_freed", "gc_id": 52, "seg": 8, "free_after": 4, "wall_s": 0.963}
+{"event": "gc_begin", "ts_ns": 1515918299736046, "gc_id": 53, "seg": 4, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 0.9634}
+{"event": "gc_done", "ts_ns": 1515918306341209, "gc_id": 53, "seg": 4, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 6601897, "bytes_moved": 33152, "free_after_pending": 3, "wall_s": 0.9698}
+{"event": "gc_freed", "gc_id": 53, "seg": 4, "free_after": 4, "wall_s": 0.971}
+{"event": "gc_begin", "ts_ns": 1515918307731141, "gc_id": 54, "seg": 10, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 4, "wall_s": 0.9714}
+{"event": "gc_done", "ts_ns": 1515918333607936, "gc_id": 54, "seg": 10, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 4, "race_skips": 3, "bad": 0, "duration_ns": 25873085, "bytes_moved": 16576, "free_after_pending": 2, "wall_s": 0.9971}
+{"event": "gc_freed", "gc_id": 54, "seg": 10, "free_after": 3, "wall_s": 0.9984}
+{"event": "gc_begin", "ts_ns": 1515918335122965, "gc_id": 55, "seg": 6, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 3, "wall_s": 0.9988}
+{"event": "gc_done", "ts_ns": 1515918338585137, "gc_id": 55, "seg": 6, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 3458031, "bytes_moved": 24864, "free_after_pending": 3, "wall_s": 1.0021}
+{"event": "gc_freed", "gc_id": 55, "seg": 6, "free_after": 4, "wall_s": 1.004}
+{"event": "gc_begin", "ts_ns": 1515918340753569, "gc_id": 56, "seg": 7, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 1.0045}
+{"event": "gc_done", "ts_ns": 1515918368301055, "gc_id": 56, "seg": 7, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 27543381, "bytes_moved": 33152, "free_after_pending": 2, "wall_s": 1.0318}
+{"event": "gc_freed", "gc_id": 56, "seg": 7, "free_after": 3, "wall_s": 1.0337}
+{"event": "gc_begin", "ts_ns": 1515918370447404, "gc_id": 57, "seg": 1, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "free_before": 3, "wall_s": 1.0341}
+{"event": "gc_done", "ts_ns": 1515918373962532, "gc_id": 57, "seg": 1, "policy": "lowutil", "live": 5, "cap": 16, "util": 0.3125, "moved": 5, "race_skips": 0, "bad": 0, "duration_ns": 3510952, "bytes_moved": 20720, "free_after_pending": 3, "wall_s": 1.0375}
+{"event": "gc_freed", "gc_id": 57, "seg": 1, "free_after": 4, "wall_s": 1.0392}
+{"event": "gc_begin", "ts_ns": 1515918375942336, "gc_id": 58, "seg": 5, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 1.0398}
+{"event": "gc_done", "ts_ns": 1515918382464227, "gc_id": 58, "seg": 5, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 6518506, "bytes_moved": 33152, "free_after_pending": 4, "wall_s": 1.046}
+{"event": "gc_freed", "gc_id": 58, "seg": 5, "free_after": 4, "wall_s": 1.0477}
+{"event": "gc_begin", "ts_ns": 1515918384412716, "gc_id": 59, "seg": 11, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "free_before": 4, "wall_s": 1.0481}
+{"event": "gc_done", "ts_ns": 1515918410729313, "gc_id": 59, "seg": 11, "policy": "lowutil", "live": 6, "cap": 16, "util": 0.375, "moved": 6, "race_skips": 0, "bad": 0, "duration_ns": 26313650, "bytes_moved": 24864, "free_after_pending": 2, "wall_s": 1.0742}
+{"event": "gc_freed", "gc_id": 59, "seg": 11, "free_after": 3, "wall_s": 1.0756}
+{"event": "gc_begin", "ts_ns": 1515918412324167, "gc_id": 60, "seg": 9, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "free_before": 3, "wall_s": 1.076}
+{"event": "gc_done", "ts_ns": 1515918417228479, "gc_id": 60, "seg": 9, "policy": "lowutil", "live": 7, "cap": 16, "util": 0.4375, "moved": 7, "race_skips": 0, "bad": 0, "duration_ns": 4900520, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 1.0807}
+{"event": "gc_freed", "gc_id": 60, "seg": 9, "free_after": 4, "wall_s": 1.0821}
+{"event": "gc_begin", "ts_ns": 1515918418809463, "gc_id": 61, "seg": 2, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 1.0825}
+{"event": "gc_done", "ts_ns": 1515918439191508, "gc_id": 61, "seg": 2, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 7, "race_skips": 1, "bad": 0, "duration_ns": 20378577, "bytes_moved": 29008, "free_after_pending": 3, "wall_s": 1.1027}
+{"event": "gc_freed", "gc_id": 61, "seg": 2, "free_after": 4, "wall_s": 1.1038}
+{"event": "gc_begin", "ts_ns": 1515918440690640, "gc_id": 62, "seg": 6, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 4, "wall_s": 1.1043}
+{"event": "gc_done", "ts_ns": 1515918444996012, "gc_id": 62, "seg": 6, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 4301751, "bytes_moved": 33152, "free_after_pending": 4, "wall_s": 1.1085}
+{"event": "gc_freed", "gc_id": 62, "seg": 6, "free_after": 5, "wall_s": 1.1098}
+{"event": "gc_begin", "ts_ns": 1515918446439231, "gc_id": 63, "seg": 8, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "free_before": 5, "wall_s": 1.1101}
+{"event": "gc_done", "ts_ns": 1515918462711110, "gc_id": 63, "seg": 8, "policy": "lowutil", "live": 8, "cap": 16, "util": 0.5, "moved": 8, "race_skips": 0, "bad": 0, "duration_ns": 16268245, "bytes_moved": 33152, "free_after_pending": 4, "wall_s": 1.1262}
+{"event": "gc_freed", "gc_id": 63, "seg": 8, "free_after": 5, "wall_s": 1.1273}
+{"event": "gc_begin", "ts_ns": 1515918464171870, "gc_id": 64, "seg": 3, "policy": "lowutil", "live": 10, "cap": 16, "util": 0.625, "free_before": 5, "wall_s": 1.1278}
+{"event": "gc_done", "ts_ns": 1515918469580326, "gc_id": 64, "seg": 3, "policy": "lowutil", "live": 10, "cap": 16, "util": 0.625, "moved": 10, "race_skips": 0, "bad": 0, "duration_ns": 5404817, "bytes_moved": 41440, "free_after_pending": 5, "wall_s": 1.1331}
+{"event": "gc_freed", "gc_id": 64, "seg": 3, "free_after": 6, "wall_s": 1.1343}
+{"event": "gc_begin", "ts_ns": 1515918471135274, "gc_id": 65, "seg": 4, "policy": "lowutil", "live": 10, "cap": 16, "util": 0.625, "free_before": 6, "wall_s": 1.1348}
+{"event": "gc_done", "ts_ns": 1515918490190775, "gc_id": 65, "seg": 4, "policy": "lowutil", "live": 10, "cap": 16, "util": 0.625, "moved": 10, "race_skips": 0, "bad": 0, "duration_ns": 19051767, "bytes_moved": 41440, "free_after_pending": 5, "wall_s": 1.1537}
+{"event": "gc_freed", "gc_id": 65, "seg": 4, "free_after": 6, "wall_s": 1.155}
+{"event": "gc_begin", "ts_ns": 1515918491644836, "gc_id": 66, "seg": 12, "policy": "lowutil", "live": 10, "cap": 16, "util": 0.625, "free_before": 6, "wall_s": 1.1555}
+{"event": "gc_done", "ts_ns": 1515918497589004, "gc_id": 66, "seg": 12, "policy": "lowutil", "live": 10, "cap": 16, "util": 0.625, "moved": 10, "race_skips": 0, "bad": 0, "duration_ns": 5940671, "bytes_moved": 41440, "free_after_pending": 6, "wall_s": 1.1611}
+{"event": "gc_freed", "gc_id": 66, "seg": 12, "free_after": 7, "wall_s": 1.1623}
+{"event": "gc_begin", "ts_ns": 1515918499056136, "gc_id": 67, "seg": 1, "policy": "lowutil", "live": 12, "cap": 16, "util": 0.75, "free_before": 7, "wall_s": 1.1627}
+{"event": "gc_done", "ts_ns": 1515918517384596, "gc_id": 67, "seg": 1, "policy": "lowutil", "live": 12, "cap": 16, "util": 0.75, "moved": 12, "race_skips": 0, "bad": 0, "duration_ns": 18324185, "bytes_moved": 49728, "free_after_pending": 6, "wall_s": 1.1809}
+{"event": "gc_freed", "gc_id": 67, "seg": 1, "free_after": 7, "wall_s": 1.1819}
+{"event": "gc_begin", "ts_ns": 1515918518543910, "gc_id": 68, "seg": 10, "policy": "lowutil", "live": 13, "cap": 16, "util": 0.8125, "free_before": 7, "wall_s": 1.1822}
+{"event": "gc_done", "ts_ns": 1515918538225124, "gc_id": 68, "seg": 10, "policy": "lowutil", "live": 13, "cap": 16, "util": 0.8125, "moved": 13, "race_skips": 0, "bad": 0, "duration_ns": 19677887, "bytes_moved": 53872, "free_after_pending": 6, "wall_s": 1.2017}
+{"event": "gc_freed", "gc_id": 68, "seg": 10, "free_after": 7, "wall_s": 1.203}
+{"event": "recovery_complete", "segments_present": 8, "free_total": 6, "reserve": 2, "rounds_replayed": 66, "rounds_unfinished": 0, "wall_s": 1.4269}

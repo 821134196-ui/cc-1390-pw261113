@@ -1,0 +1,20 @@
+{
+  "recovery": {
+    "event": "recovery_complete",
+    "segments_present": 25,
+    "free_total": 1,
+    "reserve": 1,
+    "rounds_replayed": 1237,
+    "rounds_unfinished": 1
+  },
+  "events_tail": [
+    {
+      "event": "recovery_complete",
+      "segments_present": 25,
+      "free_total": 1,
+      "reserve": 1,
+      "rounds_replayed": 1237,
+      "rounds_unfinished": 1
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="560" viewBox="0 0 940 560" role="img" aria-label="低空间写入余量导致的前台停顿总量" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+<rect width="940" height="560" fill="#fcfcfb"/>
+<text x="76.0" y="34.0" text-anchor="start" style="font-size:20px;fill:#0b0b0b;font-weight:700;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">低空间写入余量导致的前台停顿总量</text>
+<text x="76.0" y="58.0" text-anchor="start" style="font-size:12.5px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">指标为每次运行中所有前台段分配等待（5s 条件等待切片累计）之和。</text>
+<rect x="621.5" y="25.0" width="14.0" height="14.0" rx="3" fill="#2a78d6" opacity="1.0"></rect>
+<text x="643.5" y="37.0" text-anchor="start" style="font-size:13px;fill:#52514e;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">lowutil 最低利用</text>
+<rect x="779.8" y="25.0" width="14.0" height="14.0" rx="3" fill="#eb6834" opacity="1.0"></rect>
+<text x="801.8" y="37.0" text-anchor="start" style="font-size:13px;fill:#52514e;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">benefit 收益调度</text>
+<line x1="76.0" y1="476.0" x2="912.0" y2="476.0" stroke="#e1e0d9" stroke-width="1" opacity="1.0"/>
+<text x="64.0" y="480.0" text-anchor="end" style="font-size:12px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">0</text>
+<line x1="76.0" y1="380.0" x2="912.0" y2="380.0" stroke="#e1e0d9" stroke-width="1" opacity="1.0"/>
+<text x="64.0" y="384.0" text-anchor="end" style="font-size:12px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">10,000</text>
+<line x1="76.0" y1="284.0" x2="912.0" y2="284.0" stroke="#e1e0d9" stroke-width="1" opacity="1.0"/>
+<text x="64.0" y="288.0" text-anchor="end" style="font-size:12px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">20,000</text>
+<line x1="76.0" y1="188.0" x2="912.0" y2="188.0" stroke="#e1e0d9" stroke-width="1" opacity="1.0"/>
+<text x="64.0" y="192.0" text-anchor="end" style="font-size:12px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">30,000</text>
+<line x1="76.0" y1="92.0" x2="912.0" y2="92.0" stroke="#e1e0d9" stroke-width="1" opacity="1.0"/>
+<text x="64.0" y="96.0" text-anchor="end" style="font-size:12px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">40,000</text>
+<line x1="76.0" y1="476.0" x2="912.0" y2="476.0" stroke="#c3c2b7" stroke-width="1.4" opacity="1.0"/>
+<text x="22" y="284" text-anchor="middle" transform="rotate(-90 22 284)" style="font-size:13px;fill:#52514e;font-family:system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">累计停顿 (ms)</text>
+<text x="215.3" y="506.0" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:600;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">标准容量</text>
+<text x="215.3" y="528.0" text-anchor="middle" style="font-size:11.5px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">standard</text>
+<rect x="154.3" y="476.0" width="58.0" height="0.0" rx="4" fill="#2a78d6" opacity="1.0"><title>标准容量 / 固定最低利用率优先: 均值 0.0 累计停顿 (ms)；各重复 [&#x27;0.0&#x27;, &#x27;0.0&#x27;, &#x27;0.0&#x27;]</title></rect>
+<text x="183.3" y="467.0" text-anchor="middle" style="font-size:13px;fill:#0b0b0b;font-weight:700;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">0.0</text>
+<circle cx="165.9" cy="476.0" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>标准容量 · lowutil · 重复 1: 0.0</title></circle>
+<circle cx="183.3" cy="476.0" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>标准容量 · lowutil · 重复 2: 0.0</title></circle>
+<circle cx="200.7" cy="476.0" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>标准容量 · lowutil · 重复 3: 0.0</title></circle>
+<rect x="218.3" y="476.0" width="58.0" height="0.0" rx="4" fill="#eb6834" opacity="1.0"><title>标准容量 / 预计回收收益调度: 均值 0.0 累计停顿 (ms)；各重复 [&#x27;0.0&#x27;, &#x27;0.0&#x27;, &#x27;0.0&#x27;]</title></rect>
+<text x="247.3" y="467.0" text-anchor="middle" style="font-size:13px;fill:#0b0b0b;font-weight:700;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">0.0</text>
+<circle cx="229.9" cy="476.0" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>标准容量 · benefit · 重复 1: 0.0</title></circle>
+<circle cx="247.3" cy="476.0" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>标准容量 · benefit · 重复 2: 0.0</title></circle>
+<circle cx="264.7" cy="476.0" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>标准容量 · benefit · 重复 3: 0.0</title></circle>
+<text x="494.0" y="506.0" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:600;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">低空间</text>
+<text x="494.0" y="528.0" text-anchor="middle" style="font-size:11.5px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">tight</text>
+<rect x="433.0" y="142.2" width="58.0" height="333.8" rx="4" fill="#2a78d6" opacity="1.0"><title>低空间 / 固定最低利用率优先: 均值 34,774 累计停顿 (ms)；各重复 [&#x27;34,532&#x27;, &#x27;35,376&#x27;, &#x27;34,414&#x27;]</title></rect>
+<text x="462.0" y="127.4" text-anchor="middle" style="font-size:13px;fill:#0b0b0b;font-weight:700;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">34,774</text>
+<circle cx="444.6" cy="144.5" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>低空间 · lowutil · 重复 1: 34,532</title></circle>
+<circle cx="462.0" cy="136.4" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>低空间 · lowutil · 重复 2: 35,376</title></circle>
+<circle cx="479.4" cy="145.6" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>低空间 · lowutil · 重复 3: 34,414</title></circle>
+<rect x="497.0" y="138.5" width="58.0" height="337.5" rx="4" fill="#eb6834" opacity="1.0"><title>低空间 / 预计回收收益调度: 均值 35,152 累计停顿 (ms)；各重复 [&#x27;34,667&#x27;, &#x27;35,763&#x27;, &#x27;35,025&#x27;]</title></rect>
+<text x="526.0" y="123.7" text-anchor="middle" style="font-size:13px;fill:#0b0b0b;font-weight:700;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">35,152</text>
+<circle cx="508.6" cy="143.2" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>低空间 · benefit · 重复 1: 34,667</title></circle>
+<circle cx="526.0" cy="132.7" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>低空间 · benefit · 重复 2: 35,763</title></circle>
+<circle cx="543.4" cy="139.8" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>低空间 · benefit · 重复 3: 35,025</title></circle>
+<text x="772.7" y="506.0" text-anchor="middle" style="font-size:15px;fill:#0b0b0b;font-weight:600;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">倾斜访问</text>
+<text x="772.7" y="528.0" text-anchor="middle" style="font-size:11.5px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">skew</text>
+<rect x="711.7" y="468.9" width="58.0" height="7.1" rx="4" fill="#2a78d6" opacity="1.0"><title>倾斜访问 / 固定最低利用率优先: 均值 736.0 累计停顿 (ms)；各重复 [&#x27;686.4&#x27;, &#x27;841.1&#x27;, &#x27;680.5&#x27;]</title></rect>
+<text x="740.7" y="458.9" text-anchor="middle" style="font-size:13px;fill:#0b0b0b;font-weight:700;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">736.0</text>
+<circle cx="723.3" cy="469.4" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>倾斜访问 · lowutil · 重复 1: 686.4</title></circle>
+<circle cx="740.7" cy="467.9" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>倾斜访问 · lowutil · 重复 2: 841.1</title></circle>
+<circle cx="758.1" cy="469.5" r="4.2" fill="#fcfcfb" stroke="#2a78d6" stroke-width="2"><title>倾斜访问 · lowutil · 重复 3: 680.5</title></circle>
+<rect x="775.7" y="473.9" width="58.0" height="2.1" rx="4" fill="#eb6834" opacity="1.0"><title>倾斜访问 / 预计回收收益调度: 均值 222.9 累计停顿 (ms)；各重复 [&#x27;286.7&#x27;, &#x27;196.5&#x27;, &#x27;185.5&#x27;]</title></rect>
+<text x="804.7" y="464.2" text-anchor="middle" style="font-size:13px;fill:#0b0b0b;font-weight:700;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">222.9</text>
+<circle cx="787.3" cy="473.2" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>倾斜访问 · benefit · 重复 1: 286.7</title></circle>
+<circle cx="804.7" cy="474.1" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>倾斜访问 · benefit · 重复 2: 196.5</title></circle>
+<circle cx="822.1" cy="474.2" r="4.2" fill="#fcfcfb" stroke="#eb6834" stroke-width="2"><title>倾斜访问 · benefit · 重复 3: 185.5</title></circle>
+<text x="76.0" y="544.0" text-anchor="start" style="font-size:11.5px;fill:#898781;font-weight:400;" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">柱高为 3 次配对重复的均值；空心圆点为各次重复实测值；两策略使用相同场景与种子序列。</text>
+</svg>

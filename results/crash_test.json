@@ -1,0 +1,782 @@
+{
+  "pass": true,
+  "started_at": "2026-12-06 02:28:44",
+  "quick": false,
+  "cycles_planned": 2,
+  "cycles": 2,
+  "policy": "lowutil",
+  "config": {
+    "block_size": 4096,
+    "seg_records": 32,
+    "num_segments": 26,
+    "reserve_free": 2,
+    "fsync_commit": false,
+    "wal_checkpoint_bytes": 65536,
+    "gc_policy": "lowutil",
+    "gc_kick_watermark": 10,
+    "max_victim_util": 0.92,
+    "gc_drain_round_limit": 50000,
+    "bid_lock_stripes": 64,
+    "recover_on_open": true
+  },
+  "num_blocks": 512,
+  "root": "/workspace/runs/crash/vol",
+  "workdir": "/workspace/runs/crash",
+  "cycles_detail": [
+    {
+      "cycle": 0,
+      "op_base": 5000000,
+      "cont_base": 20000000,
+      "threshold_reached_at_s": 1.43,
+      "kill_returncode": -9,
+      "kill_trigger": {
+        "reason": "threshold_wait_open_timeout",
+        "lines": 17056,
+        "gc_rounds_status": 989,
+        "open_rounds_seen": [
+          {
+            "gc_id": 994,
+            "seg": 6,
+            "moves": 0,
+            "done": false
+          }
+        ],
+        "elapsed_s": 26.43
+      },
+      "done_lines_final": 17056,
+      "last_worker_status": {
+        "ops_done": 17001,
+        "gc_rounds": 989,
+        "gc_moved": 14870,
+        "gc_race_skips": 267,
+        "stall_events": 150,
+        "stall_ms": 3256.62,
+        "free_total": 1,
+        "registry": 25,
+        "fatal": null
+      },
+      "journal_open_after_kill": [],
+      "worker_log_tail": "",
+      "recovery_events": [
+        {
+          "event": "recovery_complete",
+          "segments_present": 25,
+          "free_total": 1,
+          "reserve": 1,
+          "rounds_replayed": 994,
+          "rounds_unfinished": 1
+        }
+      ],
+      "recovery_other_events": [],
+      "verify_mismatches_after_reopen": 0,
+      "verify_after_reopen_detail": {
+        "checked": 512,
+        "hard_mismatches": [],
+        "gap_unlogged_committed_bids": [],
+        "gap_op": 5017056
+      },
+      "continuation": {
+        "pass_ops": 512,
+        "stream_ops": 6000
+      },
+      "drain": {
+        "rounds": 19,
+        "duration_ns": 392617985,
+        "limited": false
+      },
+      "strict_mismatches_live": 0,
+      "verify_all_live": {
+        "checked": 512,
+        "mismatches": 0,
+        "mapped_blocks": 512
+      },
+      "gc_errors": [],
+      "utilization_table_after_cont": [
+        {
+          "seg": 0,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 1,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 2,
+          "role": "gc",
+          "live": 19,
+          "cap": 32,
+          "util": 0.5938,
+          "reserved": 0,
+          "committed": 0,
+          "used": 19,
+          "bytes_on_disk": 78736
+        },
+        {
+          "seg": 3,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 4,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 5,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 7,
+          "role": "sealed",
+          "live": 31,
+          "cap": 32,
+          "util": 0.9688,
+          "reserved": 32,
+          "committed": 32,
+          "used": 0,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 8,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 10,
+          "role": "active",
+          "live": 16,
+          "cap": 32,
+          "util": 0.5,
+          "reserved": 16,
+          "committed": 16,
+          "used": 0,
+          "bytes_on_disk": 66304
+        },
+        {
+          "seg": 11,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 12,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 16,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 19,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 22,
+          "role": "sealed",
+          "live": 30,
+          "cap": 32,
+          "util": 0.9375,
+          "reserved": 32,
+          "committed": 32,
+          "used": 0,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 23,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 24,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 25,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        }
+      ],
+      "strict_mismatches_final_reopen": 0,
+      "verify_all_final": {
+        "checked": 512,
+        "mismatches": 0,
+        "mapped_blocks": 512
+      },
+      "artifact_inventory": {
+        "segments": [
+          {
+            "name": "seg-0000.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0001.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0002.blk",
+            "bytes": 78736
+          },
+          {
+            "name": "seg-0003.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0004.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0005.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0007.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0008.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0010.blk",
+            "bytes": 66304
+          },
+          {
+            "name": "seg-0011.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0012.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0016.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0018.blk",
+            "bytes": 0
+          },
+          {
+            "name": "seg-0019.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0022.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0023.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0024.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0025.blk",
+            "bytes": 132608
+          }
+        ],
+        "mapping": [
+          {
+            "name": "snapshot.bin",
+            "bytes": 12312
+          },
+          {
+            "name": "wal.log",
+            "bytes": 0
+          }
+        ],
+        "gc": [
+          {
+            "name": "gc-checkpoint.log",
+            "bytes": 1275590
+          }
+        ],
+        "meta": [
+          {
+            "name": "seg_epochs.json",
+            "bytes": 250
+          },
+          {
+            "name": "state.json",
+            "bytes": 23
+          },
+          {
+            "name": "volume.json",
+            "bytes": 312
+          }
+        ],
+        "segment_file_count": 18,
+        "segment_bytes_total": 2134160
+      },
+      "verify_mismatches_final": 0,
+      "pass": true
+    },
+    {
+      "cycle": 1,
+      "op_base": 105000000,
+      "cont_base": 120000000,
+      "threshold_reached_at_s": 6.56,
+      "kill_returncode": -9,
+      "kill_trigger": {
+        "reason": "threshold_wait_open_timeout",
+        "lines": 21013,
+        "gc_rounds_status": 1234,
+        "open_rounds_seen": [
+          {
+            "gc_id": 1236,
+            "seg": 22,
+            "moves": 0,
+            "done": false
+          }
+        ],
+        "elapsed_s": 31.61
+      },
+      "done_lines_final": 21039,
+      "last_worker_status": {
+        "ops_done": 21001,
+        "gc_rounds": 1234,
+        "gc_moved": 18657,
+        "gc_race_skips": 329,
+        "stall_events": 169,
+        "stall_ms": 1037.23,
+        "free_total": 1,
+        "registry": 24,
+        "fatal": null
+      },
+      "journal_open_after_kill": [],
+      "worker_log_tail": "",
+      "recovery_events": [
+        {
+          "event": "recovery_complete",
+          "segments_present": 25,
+          "free_total": 1,
+          "reserve": 1,
+          "rounds_replayed": 1237,
+          "rounds_unfinished": 1
+        }
+      ],
+      "recovery_other_events": [],
+      "verify_mismatches_after_reopen": 0,
+      "verify_after_reopen_detail": {
+        "checked": 512,
+        "hard_mismatches": [],
+        "gap_unlogged_committed_bids": [],
+        "gap_op": 105021039
+      },
+      "continuation": {
+        "pass_ops": 512,
+        "stream_ops": 6000
+      },
+      "drain": {
+        "rounds": 20,
+        "duration_ns": 451165342,
+        "limited": false
+      },
+      "strict_mismatches_live": 0,
+      "verify_all_live": {
+        "checked": 512,
+        "mismatches": 0,
+        "mapped_blocks": 512
+      },
+      "gc_errors": [],
+      "utilization_table_after_cont": [
+        {
+          "seg": 0,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 2,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 3,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 5,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 6,
+          "role": "sealed",
+          "live": 30,
+          "cap": 32,
+          "util": 0.9375,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 7,
+          "role": "gc",
+          "live": 18,
+          "cap": 32,
+          "util": 0.5625,
+          "reserved": 0,
+          "committed": 0,
+          "used": 18,
+          "bytes_on_disk": 74592
+        },
+        {
+          "seg": 11,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 13,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 14,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 15,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 16,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 18,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 20,
+          "role": "active",
+          "live": 16,
+          "cap": 32,
+          "util": 0.5,
+          "reserved": 16,
+          "committed": 16,
+          "used": 0,
+          "bytes_on_disk": 66304
+        },
+        {
+          "seg": 21,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 22,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 24,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        },
+        {
+          "seg": 25,
+          "role": "sealed",
+          "live": 32,
+          "cap": 32,
+          "util": 1.0,
+          "reserved": 0,
+          "committed": 0,
+          "used": 32,
+          "bytes_on_disk": 132608
+        }
+      ],
+      "strict_mismatches_final_reopen": 0,
+      "verify_all_final": {
+        "checked": 512,
+        "mismatches": 0,
+        "mapped_blocks": 512
+      },
+      "artifact_inventory": {
+        "segments": [
+          {
+            "name": "seg-0000.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0002.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0003.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0005.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0006.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0007.blk",
+            "bytes": 74592
+          },
+          {
+            "name": "seg-0011.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0013.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0014.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0015.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0016.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0017.blk",
+            "bytes": 0
+          },
+          {
+            "name": "seg-0018.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0020.blk",
+            "bytes": 66304
+          },
+          {
+            "name": "seg-0021.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0022.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0024.blk",
+            "bytes": 132608
+          },
+          {
+            "name": "seg-0025.blk",
+            "bytes": 132608
+          }
+        ],
+        "mapping": [
+          {
+            "name": "snapshot.bin",
+            "bytes": 12312
+          },
+          {
+            "name": "wal.log",
+            "bytes": 0
+          }
+        ],
+        "gc": [
+          {
+            "name": "gc-checkpoint.log",
+            "bytes": 2778769
+          }
+        ],
+        "meta": [
+          {
+            "name": "seg_epochs.json",
+            "bytes": 274
+          },
+          {
+            "name": "state.json",
+            "bytes": 23
+          },
+          {
+            "name": "volume.json",
+            "bytes": 312
+          }
+        ],
+        "segment_file_count": 18,
+        "segment_bytes_total": 2130016
+      },
+      "verify_mismatches_final": 0,
+      "pass": true
+    }
+  ],
+  "populate_verify": {
+    "checked": 512,
+    "mismatches": 0,
+    "mapped_blocks": 512
+  },
+  "recovered_unfinished_rounds_total": 2,
+  "finished_at": "2026-12-06 02:30:28"
+}
